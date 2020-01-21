@@ -1,0 +1,13 @@
+Piggy bank (sometimes penny bank or money box) is the traditional name of a coin container normally used by children. The piggy bank is known to collectors as a "still bank" as opposed to the "mechanical banks" popular in the early 20th century. These items are also often used by companies for promotional purposes. The use of the name 'piggy bank' gave rise to its widely recognized 'pig' shape, and many financial service companies use piggy banks as logos for their savings products.
+Piggy banks are usually made of ceramic or porcelain. They are generally painted and serve as a pedagogical device to teach the rudiments of thrift and savings to children; money can be easily inserted. Many piggy banks have a rubber plug located on the underside; others are made of vinyl and have a removable nose for easy coin access. Some incorporate electronic systems which calculate the amount of money deposited. Some piggy banks do not have an opening besides the slot for inserting coins, which will lead to smashing the piggy bank with a hammer or by other means, to obtain the money within.
+origin
+The oldest Western find of a money box dates from 2nd century BC Greek colony Priene, Asia Minor, and features the shape of a miniature Greek temple with a slit in the pediment. Money boxes of various forms were also excavated in Pompeii and Herculaneum, and appear quite frequently on late ancient provincial sites, particularly in Roman Britain and along the Rhine.
+The general use of piggy banks is to store loose change in a quaint, decorative manner. Modern piggy banks are not limited to the likeness of pigs, and may come in a range of shapes, sizes and colors. They are most commonly used by temples and churches because they are locked money boxes with a narrow opening to drop cash or coins. The box is opened via a plug underneath it at regular intervals, when the collected money is counted and recorded.
+
+Nowadays piggy banks with advanced technology have been built , which works on electric energy and automatically counts the total amount added to it. 
+
+![origin of piggy bank](https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Majapahit%2C_Piggy_Bank.jpg/220px-Majapahit%2C_Piggy_Bank.jpg)
+
+![modern piggy bank](https://thepiggystore.com/wp-content/uploads/2017/09/Digital-Coin-Bank-Counter-Sorter-NUESEN-Piggy-Money-Saving-Box-Banks-with-Electronic-Counting-Function-Automatic-LCD-Display-for-US-Coins-5-600x600.jpg)
+
+![display of amount](https://thepiggystore.com/wp-content/uploads/2017/09/Digital-Coin-Bank-Counter-Sorter-NUESEN-Piggy-Money-Saving-Box-Banks-with-Electronic-Counting-Function-Automatic-LCD-Display-for-US-Coins-7-600x600.jpg)
